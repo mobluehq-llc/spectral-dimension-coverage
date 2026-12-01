@@ -1,0 +1,14 @@
+{
+ "arm": "arm1",
+ "runner_sha256": "49f762a679a5e1d130a6d1915d92fdde19f526272743caba264295eaab8cc64e",
+ "frozen": {
+  "p22lib.py": "a4517f3e056246266a6eaae2db0063b0d5fb1e2fb903946b40eb4248b3d43b91",
+  "p22amend.py": "f496087a9dad23ee92ca76f28724cc829f50b50c2011c36db86ac94d9b6806d8",
+  "p22amend8.py": "6b0964bffc9e69c8ec73d1573e2798378486f3ca638d8e5ad5ceec4f0dc8ebf3",
+  "p22amend9.py": "57eaa31d9ec29d8ce4a1c0f36b0262413027801891c71a606cae5ded483ac044"
+ },
+ "smoke": false,
+ "ncpu": 10,
+ "start": "2026-11-26T02:47:14",
+ "seconds": 961.7485489845276
+}

@@ -6,7 +6,7 @@
 %Control: page (0) single
 %Control: year (1) truncated
 %Control: production of eprint (0) enabled
-\begin{thebibliography}{9}%
+\begin{thebibliography}{12}%
 \makeatletter
 \providecommand \@ifxundefined [1]{%
  \@ifx{#1\undefined}
@@ -133,4 +133,35 @@
   {https://doi.org/10.1029/92JB00739} {\bibfield  {journal} {\bibinfo
   {journal} {J. Geophys. Res.}\ }\textbf {\bibinfo {volume} {97}},\ \bibinfo
   {pages} {14055} (\bibinfo {year} {1992})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kuusela}\ and\ \citenamefont
+  {Stark}(2017)}]{kuusela2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Kuusela}}\ and\ \bibinfo {author} {\bibfnamefont {P.~B.}\ \bibnamefont
+  {Stark}},\ }\bibfield  {title} {\bibinfo {title} {Shape-constrained
+  uncertainty quantification in unfolding steeply falling elementary particle
+  spectra},\ }\href {https://doi.org/10.1214/17-AOAS1053} {\bibfield  {journal}
+  {\bibinfo  {journal} {Ann. Appl. Stat.}\ }\textbf {\bibinfo {volume} {11}},\
+  \bibinfo {pages} {1671} (\bibinfo {year} {2017})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Whittall}\ and\ \citenamefont
+  {MacKay}(1989)}]{whittall1989}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.~P.}\ \bibnamefont
+  {Whittall}}\ and\ \bibinfo {author} {\bibfnamefont {A.~L.}\ \bibnamefont
+  {MacKay}},\ }\bibfield  {title} {\bibinfo {title} {Quantitative
+  interpretation of {NMR} relaxation data},\ }\href
+  {https://doi.org/10.1016/0022-2364(89)90011-5} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Magn. Reson.}\ }\textbf {\bibinfo {volume} {84}},\
+  \bibinfo {pages} {134} (\bibinfo {year} {1989})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ubaru}\ \emph {et~al.}(2017)\citenamefont {Ubaru},
+  \citenamefont {Chen},\ and\ \citenamefont {Saad}}]{ubaru2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Ubaru}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Chen}},\ and\
+  \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Saad}},\ }\bibfield
+  {title} {\bibinfo {title} {Fast estimation of $\mathrm{tr}(f(a))$ via
+  stochastic {L}anczos quadrature},\ }\href
+  {https://doi.org/10.1137/16M1104974} {\bibfield  {journal} {\bibinfo
+  {journal} {SIAM J. Matrix Anal. Appl.}\ }\textbf {\bibinfo {volume} {38}},\
+  \bibinfo {pages} {1075} (\bibinfo {year} {2017})}\BibitemShut {NoStop}%
 \end{thebibliography}%

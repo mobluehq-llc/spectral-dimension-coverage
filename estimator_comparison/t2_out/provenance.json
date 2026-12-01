@@ -1,0 +1,16 @@
+{
+ "runner_sha256": "489599336f9c5ff081f01d2dbc8359a62a7cedd978c93ab5d11879015c2b141e",
+ "frozen": {
+  "p22lib.py": "a4517f3e056246266a6eaae2db0063b0d5fb1e2fb903946b40eb4248b3d43b91",
+  "p22amend.py": "f496087a9dad23ee92ca76f28724cc829f50b50c2011c36db86ac94d9b6806d8",
+  "p22amend8.py": "6b0964bffc9e69c8ec73d1573e2798378486f3ca638d8e5ad5ceec4f0dc8ebf3",
+  "p22amend9.py": "57eaa31d9ec29d8ce4a1c0f36b0262413027801891c71a606cae5ded483ac044"
+ },
+ "ND": 200,
+ "NLP": 40,
+ "BUDGETS": [
+  8,
+  32,
+  128
+ ]
+}

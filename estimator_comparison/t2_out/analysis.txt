@@ -1,0 +1,62 @@
+      est  wpn   n  fail   cov   lo    hi  cov_pop  hw  se  power
+ CEN_BOOT    8 800     0  93.1 91.1  94.8     92.9 1.0 0.3   77.8
+ CEN_BOOT   32 800     0  93.6 91.7  95.2     94.0 0.5 0.2   99.1
+ CEN_BOOT  128 800     0  90.2 88.0  92.2     94.2 0.2 0.1  100.0
+CEN_DELTA    8 800     0  93.8 91.8  95.3     93.5 1.0 0.3   77.2
+CEN_DELTA   32 800     0  94.5 92.7  96.0     94.4 0.5 0.2   98.9
+CEN_DELTA  128 800     0  91.8 89.6  93.6     95.6 0.2 0.1  100.0
+   EXP_JK    8 800     0  47.9 44.4  51.4     85.2 0.3 0.1   94.4
+   EXP_JK   32 800     0  18.2 15.6  21.1     89.9 0.2 0.1  100.0
+   EXP_JK  128 800     0   0.5  0.1   1.3     89.1 0.1 0.0  100.0
+ FWD_BOOT    8 800     0  93.6 91.7  95.2     93.6 1.9 0.7   41.8
+ FWD_BOOT   32 800     0  95.4 93.7  96.7     95.4 1.0 0.3   80.4
+ FWD_BOOT  128 800     0  93.8 91.8  95.3     93.5 0.5 0.2   99.9
+FWD_DELTA    8 800     0  93.6 91.7  95.2     93.6 1.9 0.7   41.9
+FWD_DELTA   32 800     0  95.5 93.8  96.8     95.5 1.0 0.3   80.1
+FWD_DELTA  128 800     0  94.1 92.3  95.7     94.1 0.5 0.2   99.6
+       LQ    8 800     0  17.2 14.7  20.0     94.0 0.4 0.2    NaN
+       LQ   32 800     0   4.0  2.8   5.6     92.6 0.3 0.1    NaN
+       LQ  128 800     0   0.0  0.0   0.5     92.8 0.1 0.1    NaN
+      MLP    8 160     0 100.0 97.7 100.0      NaN 1.2 NaN    1.9
+      MLP   32 160     2  98.8 95.6  99.8      NaN 0.8 NaN   43.7
+      MLP  128 160     1  99.4 96.6 100.0      NaN 0.5 NaN   62.9
+   PLW_JK    8 800     0  87.6 85.1  89.8     87.9 0.9 0.3   79.6
+   PLW_JK   32 800     0  89.0 86.6  91.1     89.4 0.5 0.2   98.6
+   PLW_JK  128 800     0  87.9 85.4  90.1     91.1 0.2 0.1  100.0
+   RAT_JK    8 800     0  27.0 24.0  30.2     86.8 0.3 0.1   93.4
+   RAT_JK   32 800     0   3.8  2.5   5.3     88.0 0.1 0.1  100.0
+   RAT_JK  128 800     0   0.0  0.0   0.5     90.2 0.1 0.0  100.0
+
+verdicts: {'CEN_BOOT': 'HOLDS', 'CEN_DELTA': 'HOLDS', 'EXP_JK': 'DECLINES', 'FWD_BOOT': 'HOLDS', 'FWD_DELTA': 'HOLDS', 'LQ': 'DECLINES', 'MLP': 'HOLDS', 'PLW_JK': 'MIXED', 'RAT_JK': 'DECLINES'}
+claim (a): UNRESOLVED | claim (b): CONTRADICTED (global fits) | reproduction: PASS
+P4 FWD_DELTA cell 900: grid bias 0.0064, median mean-se at 128 0.171, wpn where se = bias ~ 9.02e+04
+P4 FWD_DELTA cell 901: grid bias 0.0064, median mean-se at 128 0.145, wpn where se = bias ~ 6.52e+04
+P4 FWD_DELTA cell 902: grid bias 0.0116, median mean-se at 128 0.192, wpn where se = bias ~ 3.47e+04
+P4 FWD_DELTA cell 903: grid bias 0.0116, median mean-se at 128 0.171, wpn where se = bias ~ 2.76e+04
+P4 CEN_DELTA cell 900: grid bias 0.0258, median mean-se at 128 0.086, wpn where se = bias ~ 1.43e+03
+P4 CEN_DELTA cell 901: grid bias 0.0258, median mean-se at 128 0.073, wpn where se = bias ~ 1.02e+03
+P4 CEN_DELTA cell 902: grid bias 0.0475, median mean-se at 128 0.097, wpn where se = bias ~ 537
+P4 CEN_DELTA cell 903: grid bias 0.0475, median mean-se at 128 0.086, wpn where se = bias ~ 419
+P4 PLW_JK cell 900: grid bias 0.0259, median mean-se at 128 0.085, wpn where se = bias ~ 1.39e+03
+P4 PLW_JK cell 901: grid bias 0.0259, median mean-se at 128 0.073, wpn where se = bias ~ 1.01e+03
+P4 PLW_JK cell 902: grid bias 0.0471, median mean-se at 128 0.097, wpn where se = bias ~ 545
+P4 PLW_JK cell 903: grid bias 0.0471, median mean-se at 128 0.086, wpn where se = bias ~ 425
+ cell        fam   L     N kind  max_abs_grid_bias  mean_abs_grid_bias  d_first   d_last  matpow_seconds  matpow_vs_spectrum_maxrel
+  900 aniso2_w16 256  4096  FWD           0.006428            0.002346 2.002947 1.000277             NaN                        NaN
+  900 aniso2_w16 256  4096  CEN           0.025797            0.010625 2.001978 1.000351             NaN                        NaN
+  900 aniso2_w16 256  4096  PLW           0.025932            0.010597 2.001978 1.000351        0.009162               5.995204e-15
+  901 aniso2_w16 512  8192  FWD           0.006428            0.001843 2.002947 1.000097             NaN                        NaN
+  901 aniso2_w16 512  8192  CEN           0.025797            0.008174 2.001978 1.000115             NaN                        NaN
+  901 aniso2_w16 512  8192  PLW           0.025932            0.008152 2.001978 1.000115        0.046369               2.886580e-15
+  902  aniso3_w8 128  8192  FWD           0.011636            0.006133 2.956470 1.002382             NaN                        NaN
+  902  aniso3_w8 128  8192  CEN           0.047454            0.026145 2.850000 1.002957             NaN                        NaN
+  902  aniso3_w8 128  8192  PLW           0.047131            0.026213 2.850000 1.002957        0.008351               2.142730e-14
+  903  aniso3_w8 256 16384  FWD           0.011636            0.004090 2.956470 1.000583             NaN                        NaN
+  903  aniso3_w8 256 16384  CEN           0.047454            0.016648 2.850000 1.000694             NaN                        NaN
+  903  aniso3_w8 256 16384  PLW           0.047131            0.016691 2.850000 1.000694        0.060381               1.163514e-13
+   N  eigh_seconds  trace_by_propagation_T1000_seconds_extrap
+ 512      0.007770                                   0.190649
+1024      0.041798                                   0.759037
+2048      0.262473                                   3.768829
+4096      2.718302                                  15.399734
+MLP t_lp median s: 1.0728925466537476

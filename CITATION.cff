@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Do error bands for the scale-dependent spectral dimension cover the exact curve? A benchmark on finite graphs with a frozen replication and a holdout"
+title: "Positivity bounds and a certified crossover test for the spectral dimension from sampled random walks"
 type: software
-version: "1.2"
-date-released: "2026-11-25"
+version: "1.3"
+date-released: "2026-11-30"
 authors:
   - family-names: Faust
     given-names: Adam

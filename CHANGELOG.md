@@ -1,7 +1,7 @@
 # Changelog
 
 ## v1.3 (30 November 2026)
-DOI: assigned at upload.
+DOI: 10.5281/zenodo.24705996.
 - Added: estimator comparison (T2) and four follow-up arms (T3) in `estimator_comparison/` (plans, scripts, results, outputs). The folder is redacted; see `estimator_comparison/REDACTION_NOTE.md`.
 - Added: paper and supplement sources and PDFs of the v1.3 text (`paper/`).
 - Unchanged: all v1.2 numbers, stored results and `CLAIMS.md` rows (491 rows checked by `verify.py`).

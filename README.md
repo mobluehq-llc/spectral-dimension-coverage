@@ -3,6 +3,8 @@
 Reproducibility bundle for paper A, **version 1.3 (30 November 2026)**. v1.3 matches the paper text in `paper/` (*Positivity bounds and a certified crossover test for the spectral dimension from sampled random walks*; `paper/A_v1_3.pdf`, supplement `paper/A_supplement_v1_3.pdf`). v1.2 matched the arXiv version 17 text. v1.0 (the version-6 text) is Zenodo DOI 10.5281/zenodo.24488979; v1.1 (the version-8 text) is Zenodo DOI 10.5281/zenodo.24520991; v1.2 is Zenodo DOI 10.5281/zenodo.24546178; v1.3 is DOI: 10.5281/zenodo.24705996.
 
 **Author:** Adam Faust, MOBLUEHQ, Inc. **Contact:** adam@mobluehq.com
+**Paper:** [arXiv:2612.02009](https://arxiv.org/abs/2612.02009).
+
 **Citation:** this version (v1.3): [10.5281/zenodo.24705996](https://doi.org/10.5281/zenodo.24705996); v1.2: [10.5281/zenodo.24546178](https://doi.org/10.5281/zenodo.24546178); v1.1: [10.5281/zenodo.24520991](https://doi.org/10.5281/zenodo.24520991); all versions (resolves to the latest): [10.5281/zenodo.24488978](https://doi.org/10.5281/zenodo.24488978). See `CITATION.cff`.
 
 ## What the paper is
